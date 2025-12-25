@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HemaVision Desktop Labeler</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>HemaVision Desktop Labeler</h1>
+        <div class="main-content">
+            <div class="upload-section">
+                <h2>Upload Images</h2>
+                <div id="drop-zone">
+                    <p>Drag and drop files here or click to select files</p>
+                    <input type="file" id="file-input" multiple>
+                </div>
+            </div>
+            <div class="labeling-section">
+                <h2 id="remaining-counter"></h2>
+                <canvas id="canvas"></canvas>
+                <button id="save-next-btn">Save & Next</button>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
